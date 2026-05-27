@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playbook de Engajamento - Avus Família</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        avus: {
+                            50: '#f0f7ff',
+                            100: '#e0effe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar for a cleaner look */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+        .nav-link.active { background-color: #eff6ff; color: #1d4ed8; font-weight: 600; border-right: 3px solid #2563eb; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col md:flex-row min-h-screen">
+
+    <!-- Mobile Header -->
+    <div class="md:hidden bg-white shadow-sm p-4 sticky top-0 z-50 flex justify-between items-center">
+        <div class="font-bold text-xl text-avus-700 flex items-center gap-2">
+            <svg class="w-6 h-6 text-avus-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+            Avus Família
+        </div>
+        <button id="mobile-menu-btn" class="text-slate-500 hover:text-slate-700 focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+    </div>
+
+    <!-- Sidebar Navigation -->
+    <nav id="sidebar" class="hidden md:flex flex-col w-full md:w-64 bg-white border-r border-slate-200 fixed md:sticky top-0 h-screen overflow-y-auto z-40 transition-transform duration-300">
+        <div class="p-6 hidden md:block">
+            <div class="font-bold text-2xl text-avus-700 flex items-center gap-2">
+                <svg class="w-8 h-8 text-avus-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                Avus Família
+            </div>
+            <p class="text-xs text-slate-500 mt-1 uppercase font-semibold tracking-wider">Benefícios FoodLover</p>
+        </div>
+        <div class="flex-1 py-4 flex flex-col gap-1">
+            <a href="#intro" class="nav-link px-6 py-3 text-sm text-slate-600 hover:bg-slate-50 hover:text-avus-700 transition-colors">1. O Avus Família</a>
+            <a href="#visao-geral" class="nav-link px-6 py-3 text-sm text-slate-600 hover:bg-slate-50 hover:text-avus-700 transition-colors">2. O que oferecemos?</a>
+            <a href="#planos" class="nav-link px-6 py-3 text-sm text-slate-600 hover:bg-slate-50 hover:text-avus-700 transition-colors">3. Os Nossos Planos</a>
+            <a href="#diferenciais" class="nav-link px-6 py-3 text-sm text-slate-600 hover:bg-slate-50 hover:text-avus-700 transition-colors">4. Vantagens Exclusivas</a>
+            <a href="#faq" class="nav-link px-6 py-3 text-sm text-slate-600 hover:bg-slate-50 hover:text-avus-700 transition-colors">5. Dúvidas Frequentes</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-6 md:p-12 lg:p-16 max-w-5xl w-full">
+        
+        <!-- Header / Intro -->
+        <section id="intro" class="mb-16 pt-8 md:pt-0">
+            <div class="inline-block px-3 py-1 bg-avus-100 text-avus-700 rounded-full text-sm font-semibold mb-4">Novidade na Eleição de Benefícios</div>
+            <h1 class="text-4xl md:text-5xl font-bold text-slate-900 mb-6 leading-tight">Saúde pra quem sempre cuidou de você: <br><span class="text-avus-600">inclua pais e avós no Avus Família!</span></h1>
+            
+            <div class="prose prose-slate max-w-none text-lg mb-8">
+                <p><strong>A gente sabe que o iFood já cuida muito bem de você, do seu cônjuge e dos seus filhos com o plano de saúde atual. Mas e os seus pais? E os seus avós?</strong></p>
+                <p>Muitas vezes, nossa família estendida acaba ficando sem cobertura. Apresentamos o <strong>Avus Família</strong>: o benefício que chegou exatamente para preencher essa lacuna. Agora você pode garantir telemedicina 24h, geriatra, e descontos de até 60% em farmácias para os seus pais, avós, sogros e quem mais importar pra você, tudo a partir de <strong>R$ 29,90/mês</strong>.</p>
+            </div>
+
+            <!-- Botão de CTA Principal -->
+            <a href="#" class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white transition-all bg-avus-600 rounded-xl hover:bg-avus-700 hover:shadow-lg shadow-md mb-8 group">
+                Quero contratar o Avus Família
+                <svg class="w-5 h-5 ml-2 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+            </a>
+            
+            <div class="bg-blue-50 border-l-4 border-avus-500 p-6 rounded-r-xl shadow-sm">
+                <p class="text-avus-900 font-medium italic">"Sua mãe precisando renovar a receita do remédio de pressão? Seu avô precisando de um geriatra e você mora em outro estado? A telemedicina 24h resolve. O Avus Família tá aqui pra isso."</p>
+            </div>
+        </section>
+
+        <!-- O que é -->
+        <section id="visao-geral" class="mb-16 scroll-mt-20">
+            <h2 class="text-3xl font-bold text-slate-900 mb-8 flex items-center gap-3">
+                <span class="bg-avus-100 p-2 rounded-lg text-avus-600">💡</span> O que o Avus Família oferece?
+            </h2>
+            <p class="text-lg text-slate-600 mb-6">Uma plataforma completa de saúde num só lugar. Com apenas um plano, garante proteção para si e mais 4 dependentes:</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col items-center text-center">
+                    <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-slate-800 mb-2">Telemedicina 24h</h3>
+                    <p class="text-sm text-slate-600">Plantão de clínico geral 24/7 e 12 especialidades médicas por videochamada através da nossa App.</p>
+                </div>
+                <!-- Card -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col items-center text-center">
+                    <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-slate-800 mb-2">Até 5 Pessoas</h3>
+                    <p class="text-sm text-slate-600">Proteção para o titular + 4 dependentes (foco total nos seus pais, avós, sogros, irmãos ou tios).</p>
+                </div>
+                <!-- Card -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col items-center text-center">
+                    <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                    </div>
+                    <h3 class="font-bold text-slate-800 mb-2">Descontos Reais</h3>
+                    <p class="text-sm text-slate-600">Até 60% OFF em medicamentos em mais de 7 mil farmácias + descontos em consultas e exames.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Planos e Comparativo -->
+        <section id="planos" class="mb-16 scroll-mt-20">
+            <h2 class="text-3xl font-bold text-slate-900 mb-8 flex items-center gap-3">
+                <span class="bg-avus-100 p-2 rounded-lg text-avus-600">📋</span> Escolha o plano ideal
+            </h2>
+            <p class="text-slate-600 mb-6">Temos 2 opções na Eleição de Benefícios para escolher conforme as necessidades da sua família:</p>
+
+            <div class="overflow-x-auto bg-white rounded-xl shadow-sm border border-slate-200 mb-8">
+                <table class="w-full text-left border-collapse min-w-[600px]">
+                    <thead>
+                        <tr>
+                            <th class="p-4 border-b border-slate-200 bg-slate-50 font-semibold text-slate-600 w-2/4">Benefício</th>
+                            <th class="p-4 border-b border-slate-200 bg-avus-50 font-bold text-avus-800 text-center w-1/4">
+                                ESSENCIAL<br><span class="text-2xl text-avus-600">R$ 29,90</span><span class="text-xs font-normal">/mês</span>
+                            </th>
+                            <th class="p-4 border-b border-slate-200 bg-avus-100 font-bold text-avus-900 text-center w-1/4">
+                                COMPLETO<br><span class="text-2xl text-avus-700">R$ 49,90</span><span class="text-xs font-normal">/mês</span>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100 text-sm">
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 text-slate-700">Telemedicina 24h + 12 especialidades</td>
+                            <td class="p-4 text-center text-emerald-500"><svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg></td>
+                            <td class="p-4 text-center text-emerald-500"><svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg></td>
+                        </tr>
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 text-slate-700 font-medium">Consultas gratuitas por ano</td>
+                            <td class="p-4 text-center font-bold text-avus-600 text-lg">4</td>
+                            <td class="p-4 text-center font-bold text-avus-700 text-lg">8</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 text-slate-700">Até 4 dependentes incluídos</td>
+                            <td class="p-4 text-center text-emerald-500"><svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg></td>
+                            <td class="p-4 text-center text-emerald-500"><svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg></td>
+                        </tr>
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 text-slate-700">Descontos em consultas presenciais, exames e odontologia</td>
+                            <td class="p-4 text-center text-emerald-500"><svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg></td>
+                            <td class="p-4 text-center text-emerald-500"><svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg></td>
+                        </tr>
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-4 text-slate-700 font-medium">Até 60% OFF em medicamentos</td>
+                            <td class="p-4 text-center text-emerald-500"><svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg></td>
+                            <td class="p-4 text-center text-emerald-500"><svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg></td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 bg-amber-50/30">
+                            <td class="p-4 text-slate-800 font-medium border-l-4 border-amber-400">Serviços farmacêuticos gratuitos (pressão, glicemia, etc.)</td>
+                            <td class="p-4 text-center text-slate-300"><svg class="w-5 h-5 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg></td>
+                            <td class="p-4 text-center text-emerald-500"><svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg></td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 bg-amber-50/30">
+                            <td class="p-4 text-slate-800 font-medium border-l-4 border-amber-400">Vacina da gripe (1 dose/ano na Drogasil/Raia)</td>
+                            <td class="p-4 text-center text-slate-300"><svg class="w-5 h-5 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg></td>
+                            <td class="p-4 text-center text-emerald-500"><svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg></td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 bg-amber-50/30">
+                            <td class="p-4 text-slate-800 font-medium border-l-4 border-amber-400">Seguro acidentes pessoais (R$ 10 mil) + Assistência funeral (R$ 5 mil)</td>
+                            <td class="p-4 text-center text-slate-300"><svg class="w-5 h-5 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg></td>
+                            <td class="p-4 text-center text-emerald-500"><svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="p-4 bg-slate-50 text-xs text-slate-500 border-t border-slate-200">
+                    * Consultas excedentes: R$ 69,90 via app. Dependentes adicionais (além dos 4 incluídos): R$ 9,90/mês cada. Pagamento anual parcelado em até 12x no cartão.
+                </div>
+            </div>
+            
+            <!-- Target Audience Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                <div class="bg-blue-50 p-6 rounded-xl border border-blue-100">
+                    <h3 class="font-bold text-avus-700 mb-2">Para quem é o Plano Essencial?</h3>
+                    <p class="text-sm text-slate-700">Ideal para garantir telemedicina rápida e economia diária na farmácia para os medicamentos de uso contínuo dos seus pais e avós, de onde quer que eles estejam.</p>
+                </div>
+                <div class="bg-indigo-50 p-6 rounded-xl border border-indigo-100">
+                    <h3 class="font-bold text-indigo-700 mb-2">Para quem é o Plano Completo?</h3>
+                    <p class="text-sm text-slate-700">Ideal para idosos que necessitam de acompanhamento mais frequente (8 consultas), valorizam a prevenção (vacina, exames) e querem a facilidade dos serviços farmacêuticos gratuitos perto de casa.</p>
+                </div>
+            </div>
+            
+            <!-- Botão Secundário -->
+            <div class="text-center md:text-left">
+                <a href="#" class="inline-flex items-center px-6 py-3 font-semibold text-avus-700 border-2 border-avus-500 rounded-lg hover:bg-avus-50 transition-colors">
+                    Fazer a minha contratação agora
+                </a>
+            </div>
+        </section>
+
+        <!-- Diferenciais -->
+        <section id="diferenciais" class="mb-16 scroll-mt-20">
+            <h2 class="text-3xl font-bold text-slate-900 mb-8 flex items-center gap-3">
+                <span class="bg-avus-100 p-2 rounded-lg text-avus-600">🎁</span> Vantagens exclusivas
+            </h2>
+
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4 mb-8">
+                <li class="flex items-start gap-3">
+                    <svg class="w-5 h-5 text-emerald-500 mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                    <div><span class="font-bold text-slate-800">Sem restrição de idade:</span> perfeito para incluir pais e avós. Desde bebês até idosos, todos usam a telemedicina.</div>
+                </li>
+                <li class="flex items-start gap-3">
+                    <svg class="w-5 h-5 text-emerald-500 mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                    <div><span class="font-bold text-slate-800">Sem exclusão por doenças:</span> doenças crônicas ou pré-existentes não impedem o uso da telemedicina ou descontos.</div>
+                </li>
+                <li class="flex items-start gap-3">
+                    <svg class="w-5 h-5 text-emerald-500 mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                    <div><span class="font-bold text-slate-800">Sem carência:</span> aderiu? Já pode marcar a consulta do seu familiar na mesma hora pelo App.</div>
+                </li>
+                <li class="flex items-start gap-3">
+                    <svg class="w-5 h-5 text-emerald-500 mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                    <div><span class="font-bold text-slate-800">Cobertura Nacional:</span> seus pais moram em outro estado? Não tem problema, a rede atende todo o Brasil.</div>
+                </li>
+                <li class="flex items-start gap-3">
+                    <svg class="w-5 h-5 text-emerald-500 mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                    <div><span class="font-bold text-slate-800">A solução para o "gap" familiar:</span> você escolhe livremente quem incluir — pais, avós, sogros, irmãos e muito mais.</div>
+                </li>
+            </ul>
+
+            <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm mt-8">
+                <h3 class="font-bold text-slate-800 mb-4 border-b pb-2">12 Especialidades Médicas Incluídas</h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-sm rounded-full">Clínica Geral (24h)</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-sm rounded-full">Pediatria</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-sm rounded-full">Cardiologia</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-sm rounded-full">Dermatologia</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-sm rounded-full">Endocrinologia</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-sm rounded-full">Geriatria</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-sm rounded-full">Ginecologia/Obstetrícia</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-sm rounded-full">Ortopedia</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-sm rounded-full">Otorrinolaringologia</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-sm rounded-full">Urologia</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-sm rounded-full">Nutrição</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-sm rounded-full">Psicologia/Psiquiatria</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="mb-16 scroll-mt-20">
+            <h2 class="text-3xl font-bold text-slate-900 mb-8 flex items-center gap-3">
+                <span class="bg-avus-100 p-2 rounded-lg text-avus-600">❓</span> Dúvidas Frequentes (FAQ)
+            </h2>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 divide-y divide-slate-100">
+                <!-- FAQ Item -->
+                <div class="p-6">
+                    <h4 class="font-bold text-slate-800 flex items-center gap-2 mb-2">
+                        <svg class="w-5 h-5 text-avus-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Quem pode ser incluído como dependente?
+                    </h4>
+                    <p class="text-slate-600 text-sm ml-7">O foco principal é quem ficou de fora do seu plano atual do iFood! Inclua pais, avós, sogros, tios, irmãos e outros dependentes. São até 4 dependentes incluídos, com opção de adicionar mais por R$ 9,90/mês cada.</p>
+                </div>
+                <!-- FAQ Item -->
+                <div class="p-6 bg-slate-50">
+                    <h4 class="font-bold text-slate-800 flex items-center gap-2 mb-2">
+                        <svg class="w-5 h-5 text-avus-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Meus avós são bem idosos. Eles podem usar?
+                    </h4>
+                    <p class="text-slate-600 text-sm ml-7">Com certeza! Não há restrição de idade na telemedicina. Geriatria, inclusive, é uma das especialidades com maior procura e está 100% incluída.</p>
+                </div>
+                <!-- FAQ Item -->
+                <div class="p-6">
+                    <h4 class="font-bold text-slate-800 flex items-center gap-2 mb-2">
+                        <svg class="w-5 h-5 text-avus-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Meus pais têm doenças pré-existentes. Posso aderir?
+                    </h4>
+                    <p class="text-slate-600 text-sm ml-7">Sim! Não há exclusão por doenças pré-existentes para utilização da telemedicina e ativação de descontos em farmácias.</p>
+                </div>
+                <!-- FAQ Item -->
+                <div class="p-6 bg-slate-50">
+                    <h4 class="font-bold text-slate-800 flex items-center gap-2 mb-2">
+                        <svg class="w-5 h-5 text-avus-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        O que acontece se eu usar todas as consultas gratuitas?
+                    </h4>
+                    <p class="text-slate-600 text-sm ml-7">Você ou seus dependentes podem continuar usando a telemedicina normalmente, pagando apenas R$ 69,90 por consulta excedente direto via app.</p>
+                </div>
+                <!-- FAQ Item -->
+                <div class="p-6">
+                    <h4 class="font-bold text-slate-800 flex items-center gap-2 mb-2">
+                        <svg class="w-5 h-5 text-avus-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        O Avus substitui o plano de saúde do iFood?
+                    </h4>
+                    <p class="text-slate-600 text-sm ml-7">Não! Você continua com o seu plano corporativo para você, seu cônjuge e filhos. O Avus Família atua como um <strong>complemento</strong> para você estender cuidados de saúde (telemedicina, descontos em farmácias, etc.) aos seus pais, avós e outros familiares que não têm cobertura pelo iFood.</p>
+                </div>
+                 <!-- FAQ Item -->
+                 <div class="p-6 bg-slate-50">
+                    <h4 class="font-bold text-slate-800 flex items-center gap-2 mb-2">
+                        <svg class="w-5 h-5 text-avus-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Como funciona o pagamento?
+                    </h4>
+                    <p class="text-slate-600 text-sm ml-7">O contrato é anual, com pagamento facilitado e parcelado em até 12x no cartão de crédito.</p>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="#" class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white transition-all bg-avus-600 rounded-xl hover:bg-avus-700 hover:shadow-lg shadow-md group">
+                    Aderir ao Avus Família
+                    <svg class="w-5 h-5 ml-2 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+            </div>
+        </section>
+        
+        <footer class="mt-20 pt-8 border-t border-slate-200 text-center text-slate-500 text-sm">
+            <p>Portal de Benefícios FoodLover • Avus Família</p>
+        </footer>
+    </main>
+
+    <script>
+        // Mobile menu toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const sidebar = document.getElementById('sidebar');
+
+        btn.addEventListener('click', () => {
+            sidebar.classList.toggle('hidden');
+            // Prevent body scroll when menu is open on mobile
+            if(!sidebar.classList.contains('hidden')){
+                document.body.style.overflow = 'hidden';
+            } else {
+                document.body.style.overflow = '';
+            }
+        });
+
+        // Close sidebar on link click (mobile)
+        const navLinks = document.querySelectorAll('.nav-link');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth < 768) {
+                    sidebar.classList.add('hidden');
+                    document.body.style.overflow = '';
+                }
+            });
+        });
+
+        // Active link highlighting based on scroll
+        const sections = document.querySelectorAll("section");
+        
+        window.addEventListener("scroll", () => {
+            let current = "";
+            sections.forEach((section) => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop - 150) {
+                    current = section.getAttribute("id");
+                }
+            });
+
+            navLinks.forEach((link) => {
+                link.classList.remove("active");
+                if (link.getAttribute("href").includes(current) && current !== "") {
+                    link.classList.add("active");
+                }
+            });
+        });
+    </script>
+</body>
+</html>
